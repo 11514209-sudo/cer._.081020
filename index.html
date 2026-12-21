@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="林芳妤的個人檔案：食一仁 09號，喜歡音樂、K-pop、運動與做麵包。">
+  <title>林芳妤｜個人檔案</title>
+  <style>
+    :root {
+      --pink: #f5a9c5;
+      --pink-light: #fff0f6;
+      --purple: #8d78ad;
+      --ink: #413849;
+      --muted: #766d7b;
+      --white: #fff;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      padding: 48px 20px;
+      display: grid;
+      place-items: center;
+      font-family: "Noto Sans TC", "Microsoft JhengHei", sans-serif;
+      color: var(--ink);
+      background: linear-gradient(135deg, #fff5f8, #f4efff);
+    }
+    .profile {
+      width: min(100%, 760px);
+      padding: clamp(28px, 6vw, 54px);
+      background: rgba(255,255,255,.92);
+      border: 1px solid #f6dce8;
+      border-radius: 28px;
+      box-shadow: 0 18px 55px rgba(117, 83, 123, .12);
+    }
+    .eyebrow {
+      display: inline-block;
+      padding: 8px 14px;
+      border-radius: 999px;
+      color: #a34e78;
+      background: var(--pink-light);
+      font-size: .9rem;
+      letter-spacing: .08em;
+    }
+    h1 { margin: 18px 0 8px; font-size: clamp(2rem, 7vw, 3.2rem); }
+    .intro { color: var(--muted); line-height: 1.9; }
+    h2 { margin: 34px 0 14px; font-size: 1.2rem; color: var(--purple); }
+    .interests { display: flex; flex-wrap: wrap; gap: 10px; }
+    .tag {
+      padding: 10px 14px;
+      border: 1px solid #f4d7e4;
+      border-radius: 999px;
+      background: #fff8fb;
+    }
+    .strength {
+      padding: 18px 20px;
+      border-left: 4px solid var(--pink);
+      border-radius: 12px;
+      background: #fff7fa;
+      line-height: 1.8;
+    }
+    footer {
+      margin-top: 38px;
+      padding-top: 22px;
+      border-top: 1px solid #f1e5ed;
+      text-align: center;
+      color: var(--purple);
+      font-weight: 700;
+      letter-spacing: .04em;
+    }
+    footer small { display: block; margin-top: 8px; color: var(--muted); font-weight: 400; }
+  </style>
+</head>
+<body>
+  <main class="profile">
+    <span class="eyebrow">MY PERSONAL PROFILE ♡</span>
+    <h1>嗨！我是林芳妤 👋</h1>
+    <p class="intro"><strong>食一仁｜09 號</strong><br>
+      用熱情探索喜歡的事，也用邏輯拆解遇到的問題。
+    </p>
+
+    <section>
+      <h2>✨ About Me</h2>
+      <p class="intro">
+        大家好，我是林芳妤！喜歡音樂、舞蹈和各種運動，也享受親手製作麵包的過程。
+        對我來說，生活就是不斷嘗試、學習，並找到自己的節奏。
+      </p>
+    </section>
+
+    <section>
+      <h2>💗 My Interests</h2>
+      <div class="interests">
+        <span class="tag">🎧 聽歌</span>
+        <span class="tag">💃 跳 K-pop</span>
+        <span class="tag">🏸 打羽球</span>
+        <span class="tag">🏀 打籃球</span>
+        <span class="tag">🍞 做麵包</span>
+      </div>
+    </section>
+
+    <section>
+      <h2>🧠 My Strength</h2>
+      <div class="strength">
+        <strong>問題拆解｜Problem Solving</strong><br>
+        擅長把複雜的問題整理成較小、清楚的步驟，逐一思考並找出解決方向。
+      </div>
+    </section>
+
+    <footer>
+      Stay Creative, Stay Active ♡
+      <small>Thanks for visiting my profile!</small>
+    </footer>
+  </main>
+</body>
+</html>
